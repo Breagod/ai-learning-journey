@@ -1,7 +1,8 @@
-print("Красивий заголовок")
-input("Як тебе звати? ")
-a = int(input("Скільки тобі років? "))
-if a >= 18:
+print("AI ACCESS CHECKER")
+name = input("Як тебе звати? ")
+print("Привіт, " + name + "!")
+age = int(input("Скільки тобі років? "))
+if age >= 18:
     print("Доступ дозволено")
 else:
     print("Доступ заборонено")
