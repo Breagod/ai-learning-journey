@@ -16,7 +16,7 @@ elif number < 0:
     print("Число від'ємне")
 else:
     print("Число дорівнює нулю")
-1
+
 # Завдання 3
 evaluation = int(input("Введи оцінку (0-100): "))
 if evaluation >= 90 and evaluation <= 100:
@@ -51,27 +51,36 @@ height = float(input("Який твій зріст? "))
 weight = float(input("Яка твоя вага? "))
 
 age = curent_year - year_of_birth
-BMI = weight / (height ** 2)
+bmi = weight / (height ** 2)
 
-print("="*20)
+print("=" * 20)
 print("Профіль користувача")
-print("="*20)
+print("=" * 20)
 
 print(f"Ім'я: {name}")
 print(f"Вік: {age} років")
-print(f"Індекс маси тіла: {BMI:.2f}")
+print(f"Індекс маси тіла: {bmi:.2f}")
 
-if BMI < 18.5:
+if bmi < 18.5:
     print("Недостатня вага")
-elif BMI >= 18.5 and BMI < 25:
+elif 18.5 <= bmi < 25:
     print("Нормальна вага")
-elif BMI >= 25 and BMI < 30:
+elif 25 <= bmi < 30:
     print("Надлишкова вага")
-elif BMI >= 30:
+elif bmi >= 30:
     print("Ожиріння")
 else:
     print("Помилка у розрахунку BMI")
 
+# Мінічелендж
+secret_number = 7 
 
-
-
+user_number = int(input("Вгадай секретне число (від 1 до 10): "))
+if user_number == secret_number:
+    print("Вітаю! Ти вгадав секретне число!")
+elif user_number < secret_number:
+    print("Твоє число менше за секретне число. Спробуй ще раз!")
+elif user_number > secret_number:
+    print("Твоє число більше за секретне число. Спробуй ще раз!")   
+else:
+    print("Помилка у введенні числа.")
